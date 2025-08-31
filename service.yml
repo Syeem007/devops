@@ -38,6 +38,10 @@ eingangsdatenbank-69d995f5d4-jn9xv
 kubectl exec -it eingangsdatenbank-69d995f5d4-jn9xv
  -c mysql -- \
   mysql -h 127.0.0.1 -P 3306 -u appuser -p myappdb
+  
+  
+kubectl port-forward service/eingangsdatenbank-web 8080:8080
+kubectl port-forward service/eingangsdatenbank-mysql 3306:3306
 
 
 
